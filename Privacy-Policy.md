@@ -1,5 +1,3 @@
-# Privacy Policy
-
 ## Introduction
 
 This document states the **privacy policy** of the app named **Sunrise and Sunset Times** (abbreviated as the App below).
@@ -33,4 +31,4 @@ Since personal data is not collected by the Developer, there is no data retentio
 
 ## Contact
 
-If you have questions or concerns with respect to this policy, please contact Wing Chung Leung at lwchkg@gmail.com.
+If you have questions or concerns with respect to this policy, please contact Wing Chung Leung by starting a “new discussion” in the Discussion tab, or by emailing lwchkgdev@gmail.com.
