@@ -2,11 +2,18 @@
 
 This app displays the sunrise and sunset times, and also the civil twilight times.
 
-# How
+## How to use the app
 
+- Open the app. ([Web version](https://lwchkg.github.io/sunrise_sunset_calculator/))
+- Allow the use of location. (Or manually enter the latitude and longitude.)
+- Now you can find the predicted sunrise, sunset and civil twilight times.
+
+## How to read the results
+
+### Sunrise and sunset times
 
 The sunrise and sunset times in the app are calculated with an algorithm. The actual sunrise and sunset times depends on actual atmospheric conditions, which cannot be predicted by calculations. Therefore, the actual sunrise and sunset times can differ from the calculated times by a few minutes.
 
-Some sunlight, known as twilight, is present even before sunrise and after sunset. If your main concern is about sunlight, the civil twilight times is most likely more useful.
+### Civil twilight
 
-If you allow the app to access your location, the sunrise and sunset times are calculated automatically without user input. Otherwise, just enter the latitude and longitude to have the calculations done.
+Some sunlight, known as twilight, is present even before sunrise and after sunset. If your main concern is about sunlight, the civil twilight times is most likely more useful.
