@@ -9,7 +9,7 @@ This app displays the sunrise and sunset times, and also the civil twilight time
 - Now you can find the predicted sunrise, sunset and civil twilight times.
 - Civil twilight times are more useful to see if there is sunlight, while sunrise and sunset times is for you to observe the sun. There is some sunlight even when the sun is below the horizon.
 
-## How to read the results
+## What do the results mean?
 
 ### Sunrise and sunset times
 
