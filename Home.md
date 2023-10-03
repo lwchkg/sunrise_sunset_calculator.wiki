@@ -7,13 +7,16 @@ This app displays the sunrise and sunset times, and also the civil twilight time
 - Open the app. ([Web version](https://lwchkg.github.io/sunrise_sunset_calculator/))
 - Allow the use of location. (Or manually enter the latitude and longitude.)
 - Now you can find the predicted sunrise, sunset and civil twilight times.
+- Civil twilight times are more useful to see if there is sunlight, while sunrise and sunset times is for you to observe the sun. There is some sunlight even when the sun is below the horizon.
 
 ## How to read the results
 
 ### Sunrise and sunset times
 
-The sunrise and sunset times in the app are calculated with an algorithm. The actual sunrise and sunset times depends on actual atmospheric conditions, which cannot be predicted by calculations. Therefore, the actual sunrise and sunset times can differ from the calculated times by a few minutes.
+The sunrise and sunset times in the app are calculated with an algorithm. The actual sunrise and sunset times depends on [actual atmospheric conditions](https://en.wikipedia.org/wiki/Atmospheric_refraction), which cannot be predicted by calculations. Therefore, the actual sunrise and sunset times can differ from the calculated times by a few minutes.
+
+For details about the algorithm used, read [NOAA Sunrise/Sunset and Solar Position Calculators](https://gml.noaa.gov/grad/solcalc/calcdetails.html).
 
 ### Civil twilight
 
-Some sunlight, known as twilight, is present even before sunrise and after sunset. If your main concern is about sunlight, the civil twilight times is most likely more useful.
+Some sunlight, known as [twilight](https://en.wikipedia.org/wiki/Twilight), is present even before sunrise and after sunset due to sunlight scattering. During civil twilight sunlight is generally enough for outdoor activities.
